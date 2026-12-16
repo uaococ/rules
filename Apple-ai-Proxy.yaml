@@ -9,6 +9,7 @@ domain_keyword_set:
   - apple-relay
   - gspe1-ssl.ls.apple.com
   - app.apple.com
+  - apps.apple.com
   - ropes.apple.com
   - issuer.apple.com
   - cp4.cloudflare.com
